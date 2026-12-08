@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alp-ai.com/sitemap.xml
+
+# Personal sales demos, not for search
+Disallow: /demo/
